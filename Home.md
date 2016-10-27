@@ -21,11 +21,3 @@ Degree: Mobile Development BS
 Institution: Full Sail University  
 
 [Adobe XD Prototype LINK](http://adobe.ly/2dZ5zvN)
-
----
-
-For help with this Wiki, please visit the Help and FAQs sections in the Wiki's pages.
-
-
-
-
