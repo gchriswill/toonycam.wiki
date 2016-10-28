@@ -3,7 +3,7 @@
 **Demographics Profile**
 - This should be a broad definition of intended app Users
 
-**Audience**
+**Target Audience**
 - This area should represent a more narrowed subset of the stated Demographics
 
 **Personas**
