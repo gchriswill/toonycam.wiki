@@ -15,10 +15,10 @@ This Wiki documentation provides with additional and detailed information of Too
 
 ---
 
-Prepared by: Christopher Gonzalez - @gchriswill  
-Prepared On: October 27, 2016  
-Course: Integrated Product Deployment  
-Degree: Mobile Development BS  
-Institution: Full Sail University  
+**Prepared by:** Christopher Gonzalez - @gchriswill  
+**Prepared On:** October 27, 2016  
+**Course:** Integrated Product Deployment  
+**Degree:** Mobile Development BS  
+**Institution:** Full Sail University  
 
 [Adobe XD Prototype LINK](http://adobe.ly/2dZ5zvN)
