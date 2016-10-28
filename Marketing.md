@@ -1,5 +1,15 @@
 #Marketing section coming soon! 😎 
 
+**Brief Overview**
+
+---
+
+**Competitive Analysis**
+- Validates the approach of the actual problem versus current solutions
+- Include the SWOTs for Toony Cam versus competition
+
+---
+
 **Product pricing**
 - Commercial objectives
 - Price model and price point
