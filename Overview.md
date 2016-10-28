@@ -16,6 +16,6 @@ Recent studies indicate that our children are becoming less and less creative ov
 
 **Our Solution**
 
-> We took part and found a way to help children develop their creative, collaborative and logical motor-skills while providing an enjoyable experience that allows to identify them self with their favorite cartoon character, producing emotions of success, fun and happiness overall.
+> We took part and found a way to help children develop their creative, collaborative and logical motor-skills while providing an enjoyable experience that allows to identify themselves with their favorite cartoon character, producing emotions of success, fun and happiness overall.
  
 Toony Cam is aiming to help develop and build new creative, collaborative and logical skills by guiding their tasks through a set of visual representations from familiar cartoon face’s feature objects, through the process of creating and/or editing an image by their  and/or collaboratively with a friend.  An automated process initially will build confidence by showing them how they could use combinations of items to generate different image outputs. The opportunity to manually create and modify will always be available for when they feel confident enough to do it by themselves.
