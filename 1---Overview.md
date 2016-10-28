@@ -10,7 +10,7 @@ The Toony Cam app allows its users to take a selfie image with a cartoon face fi
 
 > There are numerous camera apps within the App Stores ecosystems. There are very few apps of this category dedicated for kids. And these few apps don't provide ways to benefit kids and don't help them develop creative skills, which are important in the growing process of a child.
 
-Recent studies indicate that our children are becoming less and less creative overtime. They are not being provided with opportunities to develop creative based skills on their childhood. Children are taught and helped to achieve goals. They’re just being told what to do, when to do it and how to do it. This affects in a more mature state of a child due to at some point they won’t have a set of instructions to follow and will need to use their creative and logical skills to overcome limits presented on their daily lives (A).
+Recent studies indicate that our children are becoming less and less creative overtime. They are not being provided with opportunities to develop creative based skills on their childhood. Children are taught and helped to achieve goals. They’re just being told what to do, when to do it and how to do it. This affects in a more mature state of a child due to at some point they won’t have a set of instructions to follow and will need to use their creative and logical skills to overcome limits presented on their daily lives.
 
 ---
 
