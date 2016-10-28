@@ -4,7 +4,7 @@
 - This should be a broad definition of intended app Users
 
 **Audience**
-- The Targeted Audience should represent a more narrowed subset of the stated Demographics
+- This area should represent a more narrowed subset of the stated Demographics
 
 **Personas**
 - Persona 1
