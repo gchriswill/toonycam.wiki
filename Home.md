@@ -1,7 +1,5 @@
 
-#Toony Cam
-
-![ICON](https://raw.githubusercontent.com/gchriswill/1611-IPY-FINAL/master/Toony%20Cam/Assets.xcassets/AppIcon.appiconset/Icon%403x.png?token=AEXVpvyaibPsITe2q5_f_7tDyAcvHsl_ks5YGU70wA%3D%3D)
+## Toony Cam
 
 > ### What is Toony Cam?
 Toony Cam is a live photo editing app where children can generate a cartoony selfie using a face filter overlay. 
